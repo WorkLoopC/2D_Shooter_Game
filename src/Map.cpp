@@ -40,9 +40,6 @@ void Map::add_props() { //Adding bald spots/flowers/rocks randomly at a random l
         m_map_props_sprite.setTextureRect(m_Rect);
         m_map_props_sprite.setPosition(static_cast<float>(rng_spawn_modulo() % 3000), static_cast<float>(rng_spawn_modulo() % 3000));
         m_map_props_vector.push_back(m_map_props_sprite);
-        if (i > sides) {
-            m_map_trees_sprite.setPosition(3000, 3000);
-        }
     }
 }
 
