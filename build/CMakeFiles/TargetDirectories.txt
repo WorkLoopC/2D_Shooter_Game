@@ -1,0 +1,4 @@
+/home/jkozel/Game/build/CMakeFiles/Game.dir
+/home/jkozel/Game/build/CMakeFiles/run.dir
+/home/jkozel/Game/build/CMakeFiles/edit_cache.dir
+/home/jkozel/Game/build/CMakeFiles/rebuild_cache.dir

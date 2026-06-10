@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/Simulations.dir/src/Animation.cpp.o CMakeFiles/Simulations.dir/src/Enemies.cpp.o CMakeFiles/Simulations.dir/src/HealthBar.cpp.o CMakeFiles/Simulations.dir/src/Map.cpp.o CMakeFiles/Simulations.dir/src/Player.cpp.o CMakeFiles/Simulations.dir/src/Projectile.cpp.o CMakeFiles/Simulations.dir/src/main.cpp.o -o Simulations 
